@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nutrition Education &amp; Guidance Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;600&display=swap">
+<style>
+body{margin:0}img{max-width:100%}[hidden]{display:none!important}
+:root{color-scheme:light;--cream:#faf7f0;--sage:#a9bfa1;--sage-d:#6f8c6a;--forest:#2f4a3a;--ink:#2a3a30;--card:#ffffff;--line:#e3e8dc;--mist:#eef3ea}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:17px/1.65 Inter,Arial,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--forest);line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1000px;margin:0 auto;padding-block:72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));position:relative}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:#faf7f0e6;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;gap:22px;overflow-x:auto;padding:12px 16px;justify-content:safe center}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--cream);z-index:21}
+nav a{color:var(--forest);text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap}
+nav a:hover{color:var(--sage-d)}
+.hero{background:linear-gradient(160deg,#eef3ea,#faf7f0 55%,#e6eee0);background-size:200% 200%;animation:drift 14s ease-in-out infinite;overflow:hidden;position:relative}
+.hero .wrap{text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px;padding-block:96px 88px}
+.avatar{width:min(320px,82vw);aspect-ratio:7/6;border-radius:26px;background:var(--sage);color:var(--forest);display:grid;place-items:center;font:700 54px Fraunces,Georgia,serif;border:5px solid #fff;box-shadow:0 12px 30px #2f4a3a22;overflow:hidden;animation:pop .9s ease both}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--sage-d);font-weight:600}
+.hero h1{font-size:clamp(38px,7vw,64px);animation:rise .9s .1s ease both}
+.tag{font-family:Fraunces,Georgia,serif;font-size:clamp(20px,3.4vw,26px);color:var(--sage-d);font-style:italic;animation:rise .9s .25s ease both}
+.intro{max-width:56ch;animation:rise .9s .4s ease both}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--forest);color:#fff;border:0;font:600 16px Inter,Arial,sans-serif;padding:14px 28px;border-radius:40px;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s;box-shadow:0 10px 24px #2f4a3a33}
+.btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 16px 30px #2f4a3a40}
+.btn:focus-visible,nav a:focus-visible,summary:focus-visible{outline:3px solid var(--sage-d);outline-offset:3px}
+h2{font-size:clamp(28px,4.5vw,40px);margin-bottom:14px}
+.lead{max-width:60ch;margin-bottom:34px;color:#4a5b50}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;min-width:0;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-8px);box-shadow:0 18px 36px #2f4a3a1a}
+.ico{width:46px;height:46px;border-radius:14px;background:var(--mist);display:grid;place-items:center;margin-bottom:14px}
+.ico svg{width:24px;height:24px;stroke:var(--forest);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:21px;margin-bottom:6px}
+.card p{font-size:15.5px;color:#4a5b50}
+.soft{background:var(--mist)}
+.edu small{color:var(--sage-d);font-weight:600;display:block;margin-bottom:4px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;transition:box-shadow .3s}
+details:hover{box-shadow:0 10px 24px #2f4a3a14}
+summary{cursor:pointer;font:700 19px Fraunces,Georgia,serif;color:var(--forest);list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--sage-d);font-size:24px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:10px;color:#4a5b50;animation:rise .4s ease both}
+.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;align-items:start}
+.contact{background:var(--forest);color:#fff;text-align:center;overflow:hidden;position:relative}
+.contact h2{color:#fff}
+.contact .wrap{max-width:700px;display:flex;flex-direction:column;align-items:center;gap:18px}
+.contact p{color:#dbe7d6}
+.contact .btn{background:#fff;color:var(--forest);box-shadow:0 12px 28px #0003}
+.contact .btn[aria-disabled="true"]{cursor:default}
+.hint{font-size:14px;opacity:.8}
+.reveal{opacity:1}
+.reveal.pre{opacity:0;transform:translateY(34px)}
+.reveal.in{opacity:1;transform:none;transition:opacity .8s ease,transform .8s ease}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-18px) rotate(8deg)}}
+@keyframes drift{50%{background-position:100% 100%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal.pre{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#offer">What I offer</a><a href="#topics">Basic topics</a><a href="#conditions">Health topics</a><a href="#contact">Contact</a></nav>
+
+<script>
+window.SITE={instagramUrl:"https://www.instagram.com/ambivert_.girl",photoUrl:"vanitha.jpg"};
+</script>
+
+<header class="hero" id="home">
+<div class="wrap">
+<div class="avatar" id="avatar" hidden></div>
+<p class="eyebrow">V. Vanitha</p>
+<h1>Nutrition Education &amp; Guidance</h1>
+<p class="tag">Learn Nutrition. Understand Food. Make Healthier Choices.</p>
+<p class="intro">Hello, I am V. Vanitha. I share reliable nutrition education and general guidance on healthy eating, and I am happy to clear your food and nutrition doubts.</p>
+<a class="btn" href="#contact">Contact Me</a>
+</div>
+</header>
+
+<section id="about"><div class="wrap">
+<div class="reveal pre">
+<h2>About me</h2>
+<p class="lead">I have studied B.Sc. Nutrition and Dietetics, and I enjoy explaining nutrition to everyone.</p>
+</div>
+<div class="grid">
+<div class="card reveal pre edu"><small>2025 – 2027 · Pursuing</small><h3>M.Sc. Food Science Technology and Nutrition</h3><p>Periyar University, Salem</p></div>
+<div class="card reveal pre edu"><small>2022 – 2025</small><h3>B.Sc. Nutrition and Dietetics</h3><p>Vivekanandha Arts and Science College for Women, Sankagiri</p></div>
+</div>
+</div></section>
+
+<section id="offer" class="soft"><div class="wrap">
+<div class="reveal pre">
+<h2>What I offer</h2>
+<p class="lead">Education and awareness for everyday healthy eating.</p>
+</div>
+<div class="grid">
+<div class="card reveal pre"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></div><h3>Nutrition Education</h3><p>Clear explanations of how food and nutrients work</p></div>
+<div class="card reveal pre"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21c-5 0-8-4-8-8 4 0 6 1 8 3 2-2 4-3 8-3 0 4-3 8-8 8z"/><path d="M12 16V6"/></svg></div><h3>Healthy Eating Guidance</h3><p>General tips for building better everyday food habits</p></div>
+<div class="card reveal pre"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v8l5 3"/></svg></div><h3>Balanced Diet Awareness</h3><p>Understanding what a balanced plate looks like</p></div>
+<div class="card reveal pre"><div class="ico"><svg viewBox="0 0 24 24"><path d="M9 9a3 3 0 1 1 4 2.8c-.7.4-1 .9-1 1.7"/><circle cx="12" cy="17.5" r=".6"/><circle cx="12" cy="12" r="9"/></svg></div><h3>Food &amp; Nutrition Doubts</h3><p>Questions about food and nutrition, answered clearly</p></div>
+<div class="card reveal pre"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></svg></div><h3>Health &amp; Wellness Awareness</h3><p>General education on healthy living</p></div>
+</div>
+</div></section>
+
+<section id="topics"><div class="wrap">
+<div class="reveal pre">
+<h2>Basic nutrition topics</h2>
+<p class="lead">Common food and nutrition doubts I can help clear.</p>
+</div>
+<div class="grid">
+<div class="card reveal pre"><h3>Balanced Diet</h3><p>What a healthy plate looks like</p></div>
+<div class="card reveal pre"><h3>Macronutrients and Micronutrients</h3><p>Carbohydrates, proteins, fats, vitamins and minerals</p></div>
+<div class="card reveal pre"><h3>Food Groups</h3><p>What each group gives our body</p></div>
+<div class="card reveal pre"><h3>Healthy Eating Habits</h3><p>Everyday habits for better food choices</p></div>
+<div class="card reveal pre"><h3>Food Label Reading</h3><p>Understanding packaged food labels</p></div>
+<div class="card reveal pre"><h3>Nutrition in Life Stages</h3><p>Children, adolescents, pregnancy and older age</p></div>
+</div>
+</div></section>
+
+<section id="conditions" class="soft"><div class="wrap">
+<div class="reveal pre">
+<h2>Health-related topics</h2>
+<p class="lead">Common doubts about food and nutrition in relation to health conditions.</p>
+</div>
+<div class="grid">
+<div class="card reveal pre"><h3>Iron Deficiency and Anemia</h3></div>
+<div class="card reveal pre"><h3>Diabetes</h3></div>
+<div class="card reveal pre"><h3>High Blood Pressure</h3></div>
+<div class="card reveal pre"><h3>Weight Management</h3></div>
+<div class="card reveal pre"><h3>Heart Health</h3></div>
+<div class="card reveal pre"><h3>Digestive Health</h3></div>
+</div>
+</div></section>
+
+<section id="contact" class="contact">
+<div class="wrap">
+<h2>Have a nutrition question?</h2>
+<p>Send me a message on Instagram and I will share educational guidance.</p>
+<a class="btn" id="igBtn" href="#contact" aria-disabled="true">Have a Nutrition Question? Message Me!</a>
+<p class="hint" id="igHint">Instagram link coming soon</p>
+</div>
+</section>
+
+<div style="height:calc(28px + env(safe-area-inset-bottom,0px))"></div>
+
+<script>
+(function(){
+ var s=window.SITE||{};
+ var b=document.getElementById('igBtn'),h=document.getElementById('igHint');
+ if(s.instagramUrl){b.href=s.instagramUrl;b.target='_blank';b.rel='noopener';b.removeAttribute('aria-disabled');h.hidden=true}
+ else{b.addEventListener('click',function(e){e.preventDefault()})}
+ if(s.photoUrl){var a=document.getElementById('avatar');a.hidden=false;a.textContent='';var i=document.createElement('img');i.src=s.photoUrl;i.alt='Vanitha';a.appendChild(i)}
+ var els=document.querySelectorAll('.reveal');
+ if(!('IntersectionObserver' in window)){return}
+ var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.classList.remove('pre');o.unobserve(e.target)}})},{threshold:.12});
+ els.forEach(function(el){if(el.getBoundingClientRect().top>innerHeight){o.observe(el)}else{el.classList.remove('pre')}});
+})();
+</script>
+</body>
+</html>
